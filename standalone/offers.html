@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privilege Suites & Curations — EMBROSHYAL Atelier</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { gold: '#C29B38', goldHover: '#D4AB47', dark: '#161412', cream: '#FAF7F2', sand: '#F4EFE6', border: '#E8E1D5', terracotta: '#9E5B42' }
+          },
+          fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['"Plus Jakarta Sans"', '-apple-system', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FAF7F2; color: #161412; font-family: 'Plus Jakarta Sans', sans-serif; }
+    @keyframes radarPulse { 0% { transform: scale(1); opacity: 0.8; } 70% { transform: scale(1.65); opacity: 0; } 100% { transform: scale(1.7); opacity: 0; } }
+    @keyframes gentleFloat { 0% { transform: translateY(0px); } 100% { transform: translateY(-6px); } }
+    @keyframes phoneRinging { 0%, 80%, 100% { transform: rotate(0deg); } 82% { transform: rotate(14deg); } 84% { transform: rotate(-14deg); } 86% { transform: rotate(10deg); } 88% { transform: rotate(-10deg); } 90% { transform: rotate(6deg); } 92% { transform: rotate(0deg); } }
+    .animate-float-wa { animation: gentleFloat 3.8s ease-in-out infinite alternate; }
+    .animate-float-ph { animation: gentleFloat 4.2s ease-in-out 0.4s infinite alternate; }
+    .pulse-wa { animation: radarPulse 2.8s cubic-bezier(0.24, 0, 0.38, 1) infinite; }
+    .pulse-ph { animation: radarPulse 2.8s cubic-bezier(0.24, 0, 0.38, 1) 1.2s infinite; }
+    .phone-ring { animation: phoneRinging 4.5s ease-in-out infinite; transform-origin: center; }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+
+  <!-- ==================== 1. TOP UTILITY ANNOUNCEMENT BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brand-border transition-all">
+    <div class="bg-brand-dark text-[#D5CEC6] text-[11px] py-1 px-4 tracking-wider uppercase flex justify-between items-center">
+      <div class="container mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <span class="text-brand-gold font-bold">Complimentary White-Glove Installation</span>
+          <span class="hidden md:inline text-[#555]">•</span>
+          <span class="hidden md:inline">Architectural 3D Visualizer Included</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="tel:+912284923000" class="hover:text-brand-gold transition-colors flex items-center gap-1">
+            <i data-lucide="phone" class="w-3 h-3 text-brand-gold"></i> +91 22 8492-3000
+          </a>
+          <span class="text-[#555]">|</span>
+          <a href="interiors.html" class="text-brand-gold hover:underline font-semibold">
+            Book 3D Design Session
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN NAVBAR (3-COLUMN BALANCED) -->
+    <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="flex flex-col group">
+          <span class="font-serif text-2xl lg:text-3xl font-semibold tracking-[0.18em] text-brand-dark group-hover:text-brand-gold transition-colors">EMBROSHYAL</span>
+          <span class="text-[9px] tracking-[0.35em] text-neutral-500 font-medium -mt-1 uppercase">Atelier & Living</span>
+        </a>
+      </div>
+
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.12em] text-brand-dark">
+        <a href="furniture.html" class="hover:text-brand-gold transition-colors py-2">Furniture</a>
+        <a href="rooms.html" class="hover:text-brand-gold transition-colors py-2">Shop by Room</a>
+        <a href="interiors.html" class="hover:text-brand-gold transition-colors py-2">Home Interiors</a>
+        <a href="collections.html" class="hover:text-brand-gold transition-colors py-2">Collections</a>
+        <a href="new-arrivals.html" class="hover:text-brand-gold transition-colors py-2">New Arrivals</a>
+        <a href="inspiration.html" class="hover:text-brand-gold transition-colors py-2">Inspiration</a>
+        <a href="offers.html" class="text-brand-terracotta border-b-2 border-brand-terracotta py-2">Offers</a>
+      </nav>
+
+      <div class="flex items-center gap-2 lg:gap-3">
+        <a href="furniture.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="search" class="w-5 h-5"></i></a>
+        <a href="index.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="heart" class="w-5 h-5"></i></a>
+        <a href="index.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="shopping-bag" class="w-5 h-5"></i></a>
+        <a href="interiors.html" class="hidden sm:inline-flex items-center justify-center h-10 px-5 bg-[#C29B38] hover:bg-[#D4AB47] text-[#161412] font-bold text-xs uppercase tracking-widest rounded transition-all shadow-md ml-2">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. EDITORIAL HERO BANNER ==================== -->
+  <div class="bg-brand-dark text-white py-24 px-4 text-center relative overflow-hidden" style="background: linear-gradient(180deg, rgba(22,20,18,0.96) 0%, rgba(22,20,18,0.85) 100%), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=85') center/cover;">
+    <div class="container mx-auto px-4 max-w-3xl">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-brand-gold/40 mb-6">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+        <span class="text-[11px] uppercase tracking-widest font-bold text-brand-gold">Private Client Privileges • 2026</span>
+      </div>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-light mb-4 leading-tight">
+        Curated Privileges for <span class="italic text-brand-gold font-normal">Enduring Living.</span>
+      </h1>
+      <p class="text-neutral-300 text-base sm:text-lg max-w-2xl mx-auto font-light leading-relaxed mb-8">
+        At Embroshyal, exceptional craftsmanship is paired with unmatched client care. Explore curated spatial suite credits, complimentary white-glove logistics, and bespoke architectural services.
+      </p>
+      <div class="flex justify-center flex-wrap gap-4">
+        <a href="#curatedEnsembles" class="h-12 px-8 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark font-bold text-xs uppercase tracking-widest rounded flex items-center gap-2 shadow-xl">
+          Explore Curated Suites <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="interiors.html" class="h-12 px-8 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-widest rounded border border-white/20 backdrop-blur-sm flex items-center">
+          Book Private 3D Session
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 3. 6 CORE PILLARS OF CLIENT PRIVILEGES ==================== -->
+  <section class="py-20 bg-[#FAF7F2]">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-brand-gold text-xs uppercase tracking-widest font-bold block mb-1">The Embroshyal Difference</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark font-medium">Included with Every Commission</h2>
+        <p class="text-neutral-500 text-sm mt-2">Transparent, sovereign standards provided across all standalone pieces and full turnkey homes.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="truck" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">Complimentary White-Glove Logistics</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Uniformed atelier joiners deliver to your room of choice, assemble, test leveling, and remove all protective packaging debris.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="compass" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">Bespoke 3D Spatial Masterplan</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Work 1-on-1 with a Senior Interior Architect to co-create photorealistic 3D VR renders customized to your exact floor plan.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="shield-check" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">10-Year Generational Guarantee</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Every solid timber sub-frame carries a serialized brass provenance badge and comprehensive decade-long structural assurance.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="credit-card" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">0% Interest Bespoke Financing</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Spread your fine furniture investment across 3, 6, or 9 months with zero processing fees and transparent milestone billing.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="award" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">Annual Timber Restorative Spa</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Our mobile restorative technicians visit biennially to re-hydrate timber grains with natural botanical hardwaxes.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg border border-brand-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-full bg-brand-sand border border-brand-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="clock" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <h3 class="font-serif text-xl text-brand-dark font-medium mb-2">Guaranteed 45-Day Move-In</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">Complete turnkey residences and bespoke modular kitchens are delivered and installed within a strict 45-day handover timeline.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4. CURATED SPATIAL SUITE ENSEMBLES ==================== -->
+  <main class="py-20 bg-[#12100E] text-white" id="curatedEnsembles">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-brand-gold text-xs uppercase tracking-widest font-bold block mb-1">Cohesive Spatial Living</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-white font-medium">Curated Room Ensembles</h2>
+        <p class="text-neutral-400 text-xs mt-2">Harmoniously paired pieces configured by our Lead Architects with built-in ensemble savings.</p>
+      </div>
+
+      <div class="space-y-10 max-w-5xl mx-auto">
+        
+        <!-- Ensemble 1 -->
+        <div class="bg-white/5 border border-white/10 rounded-lg overflow-hidden grid grid-cols-1 md:grid-cols-2 hover:border-brand-gold/50 transition-all">
+          <div class="relative min-h-[280px]">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" alt="Living Suite" class="w-full h-full object-cover">
+            <span class="absolute top-4 left-4 bg-brand-dark/90 backdrop-blur-md border border-brand-gold/40 text-brand-gold text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded">
+              Living Atelier Suite
+            </span>
+          </div>
+          <div class="p-8 flex flex-col justify-between">
+            <div>
+              <span class="text-brand-gold text-xs font-bold uppercase tracking-widest block mb-1">Save ₹43,000 on Suite Curation</span>
+              <h3 class="font-serif text-2xl sm:text-3xl text-white font-medium mb-2">The Grand Salon Living Ensemble</h3>
+              <p class="text-neutral-300 text-xs leading-relaxed mb-4">Solis Curved Bouclé 3-Seater + Atlas Travertine Center Table + Palermo Swivel Chair.</p>
+              <ul class="space-y-1.5 text-xs text-neutral-400 pb-4 border-t border-white/10 pt-3">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Matched Italian Bouclé & Honed Roman Travertine</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Complimentary White-Glove Placement</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> 10-Year Frame Warranty</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-white/10 flex justify-between items-center">
+              <div>
+                <span class="text-xs text-neutral-400 line-through block">₹3,08,000</span>
+                <span class="font-serif text-2xl text-white font-bold">₹2,65,000</span>
+              </div>
+              <a href="interiors.html" class="h-10 px-6 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark font-bold text-xs uppercase tracking-widest rounded flex items-center">
+                Commission This Suite
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ensemble 2 -->
+        <div class="bg-white/5 border border-white/10 rounded-lg overflow-hidden grid grid-cols-1 md:grid-cols-2 hover:border-brand-gold/50 transition-all">
+          <div class="relative min-h-[280px]">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80" alt="Master Bedroom Suite" class="w-full h-full object-cover">
+            <span class="absolute top-4 left-4 bg-brand-dark/90 backdrop-blur-md border border-brand-gold/40 text-brand-gold text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded">
+              Sanctuary Bedroom Suite
+            </span>
+          </div>
+          <div class="p-8 flex flex-col justify-between">
+            <div>
+              <span class="text-brand-gold text-xs font-bold uppercase tracking-widest block mb-1">Save ₹76,000 on Suite Curation</span>
+              <h3 class="font-serif text-2xl sm:text-3xl text-white font-medium mb-2">The Restorative Master Suite</h3>
+              <p class="text-neutral-300 text-xs leading-relaxed mb-4">Aurelia Cane & Fluted Oak King Bed + Dual Floating Nightstands + Elysian Bronze Wardrobe.</p>
+              <ul class="space-y-1.5 text-xs text-neutral-400 pb-4 border-t border-white/10 pt-3">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Kiln-Dried European Oak & Natural Woven Cane</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Free 3D Spatial Bedroom Blueprint</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Soft-Close Blum Mechanism Inclusions</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-white/10 flex justify-between items-center">
+              <div>
+                <span class="text-xs text-neutral-400 line-through block">₹5,21,000</span>
+                <span class="font-serif text-2xl text-white font-bold">₹4,45,000</span>
+              </div>
+              <a href="interiors.html" class="h-10 px-6 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark font-bold text-xs uppercase tracking-widest rounded flex items-center">
+                Commission This Suite
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ensemble 3 -->
+        <div class="bg-white/5 border border-white/10 rounded-lg overflow-hidden grid grid-cols-1 md:grid-cols-2 hover:border-brand-gold/50 transition-all">
+          <div class="relative min-h-[280px]">
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1000&q=80" alt="Dining Suite" class="w-full h-full object-cover">
+            <span class="absolute top-4 left-4 bg-brand-dark/90 backdrop-blur-md border border-brand-gold/40 text-brand-gold text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded">
+              Convivial Dining Suite
+            </span>
+          </div>
+          <div class="p-8 flex flex-col justify-between">
+            <div>
+              <span class="text-brand-gold text-xs font-bold uppercase tracking-widest block mb-1">Save ₹58,000 on Suite Curation</span>
+              <h3 class="font-serif text-2xl sm:text-3xl text-white font-medium mb-2">The Verona Banquet Dining Ensemble</h3>
+              <p class="text-neutral-300 text-xs leading-relaxed mb-4">Verona 8-Seater Fluted Marble Dining Table + 8 Hand-Stitched Cashmere Bouclé Chairs.</p>
+              <ul class="space-y-1.5 text-xs text-neutral-400 pb-4 border-t border-white/10 pt-3">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Monolithic Calacatta Viola Marble Slab</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Hydrophobic Stain-Resistant Nano-Seal</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-gold"></i> Single-Day Synchronized Installation</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-white/10 flex justify-between items-center">
+              <div>
+                <span class="text-xs text-neutral-400 line-through block">₹3,86,000</span>
+                <span class="font-serif text-2xl text-white font-bold">₹3,28,000</span>
+              </div>
+              <a href="interiors.html" class="h-10 px-6 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark font-bold text-xs uppercase tracking-widest rounded flex items-center">
+                Commission This Suite
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==================== 5. PRIVATE ATELIER CONSULTATION BANNER ==================== -->
+  <section class="py-20 bg-[#FAF7F2]">
+    <div class="container mx-auto px-4 lg:px-8 max-w-5xl">
+      <div class="bg-brand-dark rounded-lg p-10 lg:p-12 text-white relative overflow-hidden" style="background: linear-gradient(135deg, rgba(22,20,18,0.98) 0%, rgba(22,20,18,0.9) 100%), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80') center/cover;">
+        <div class="max-w-xl">
+          <span class="text-brand-gold text-xs uppercase tracking-widest font-bold block mb-2">Personal Concierge</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-white font-medium mb-3">Begin Your Custom Space with an Architect</h2>
+          <p class="text-neutral-300 text-sm leading-relaxed mb-6 font-light">
+            Schedule a complimentary 1-on-1 design consultation at our Mumbai or South Delhi Experience Centres, or request a virtual 3D spatial presentation from the comfort of your home.
+          </p>
+          <div class="flex flex-wrap gap-4 items-center">
+            <a href="interiors.html" class="inline-flex items-center h-12 px-8 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark text-xs uppercase tracking-widest font-bold rounded shadow-xl">
+              Schedule Private Appointment
+            </a>
+            <a href="tel:+912284923000" class="inline-flex items-center gap-2 text-xs font-bold text-white hover:text-brand-gold transition-colors ml-2">
+              <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-gold"></i> +91 22 8492-3000
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. LUXURY 4-COLUMN FOOTER ==================== -->
+  <footer class="bg-brand-dark text-white pt-16 pb-28 md:pb-16 border-t border-white/10">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-1">
+          <a href="index.html" class="inline-block mb-1">
+            <span class="font-serif text-2xl font-semibold tracking-widest text-white block">EMBROSHYAL</span>
+            <span class="text-[10px] tracking-[0.3em] text-brand-gold uppercase block">Atelier & Living</span>
+          </a>
+          <p class="text-neutral-400 text-xs leading-relaxed mt-3">“Beautifully designed products for beautifully lived spaces.”</p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Spatial Ateliers</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="rooms.html" class="hover:text-brand-gold">Living Room</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Bedroom</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Dining Room</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Home Office</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Modular Kitchen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Collections</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="furniture.html" class="hover:text-brand-gold">Curved Bouclés</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Fluted Marbles</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Artisan Cane & Teak</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Monolithic Travertine</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Experience Centres</h4>
+          <p class="text-xs text-neutral-400 mb-2">Flagship Showrooms in Mumbai, South Delhi, Bengaluru & Hyderabad.</p>
+          <a href="stores.html" class="inline-flex items-center h-9 px-4 bg-[#C29B38] text-brand-dark font-bold text-xs uppercase tracking-wider rounded mt-2">
+            Book Private Tour
+          </a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-neutral-500 gap-4">
+        <span>© 2026 Embroshyal Living Private Limited. All rights reserved.</span>
+        <span>Crafted with Sustainable FSC Certified Timbers & Artisanal Joinery.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FIXED FLOATING WHATSAPP & PHONE CONCIERGE ==================== -->
+  <aside aria-label="Quick Concierge Support" class="fixed bottom-[74px] md:bottom-8 right-4 md:right-7 flex flex-row md:flex-col gap-3 z-50">
+    <div class="relative flex items-center justify-center animate-float-wa group">
+      <span class="absolute w-11 h-11 md:w-13 md:h-13 rounded-full bg-emerald-500/40 pointer-events-none pulse-wa"></span>
+      <a href="https://wa.me/918003923000" target="_blank" class="relative w-11 h-11 md:w-13 md:h-13 bg-gradient-to-tr from-[#25D366] to-[#1EBE5D] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform cursor-pointer border border-white/30" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      </a>
+    </div>
+    <div class="relative flex items-center justify-center animate-float-ph group">
+      <span class="absolute w-11 h-11 md:w-13 md:h-13 rounded-full bg-brand-gold/40 pointer-events-none pulse-ph"></span>
+      <a href="tel:+912284923000" class="relative w-11 h-11 md:w-13 md:h-13 bg-brand-dark text-brand-gold hover:bg-brand-gold hover:text-brand-dark rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-all cursor-pointer border border-brand-gold/40" title="Call +91 22 8492-3000">
+        <i data-lucide="phone" class="w-5 h-5 phone-ring"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== STICKY MOBILE BOTTOM NAVIGATION BAR ==================== -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 h-15 bg-white/95 backdrop-blur-md border-t border-brand-border grid grid-cols-5 items-center z-40 shadow-lg py-1.5">
+    <a href="index.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="home" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Home</span>
+    </a>
+    <a href="furniture.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="grid" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Catalog</span>
+    </a>
+    <a href="furniture.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="search" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Search</span>
+    </a>
+    <a href="index.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold relative">
+      <i data-lucide="heart" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Wishlist</span>
+    </a>
+    <a href="offers.html" class="flex flex-col items-center justify-center text-brand-gold font-bold relative">
+      <i data-lucide="percent" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5">Offers</span>
+    </a>
+  </nav>
+
+  <script>
+    window.onload = () => {
+      lucide.createIcons();
+    };
+  </script>
+</body>
+</html>

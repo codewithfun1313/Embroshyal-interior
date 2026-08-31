@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop by Room — EMBROSHYAL Spatial Living</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { gold: '#C29B38', goldHover: '#D4AB47', dark: '#161412', cream: '#FAF7F2', sand: '#F4EFE6', border: '#E8E1D5', terracotta: '#9E5B42' }
+          },
+          fontFamily: { serif: ['"Cormorant Garamond"', 'Georgia', 'serif'], sans: ['"Plus Jakarta Sans"', '-apple-system', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { background-color: #FAF7F2; color: #161412; font-family: 'Plus Jakarta Sans', sans-serif; }
+    @keyframes radarPulse { 0% { transform: scale(1); opacity: 0.8; } 70% { transform: scale(1.65); opacity: 0; } 100% { transform: scale(1.7); opacity: 0; } }
+    @keyframes gentleFloat { 0% { transform: translateY(0px); } 100% { transform: translateY(-6px); } }
+    @keyframes phoneRinging { 0%, 80%, 100% { transform: rotate(0deg); } 82% { transform: rotate(14deg); } 84% { transform: rotate(-14deg); } 86% { transform: rotate(10deg); } 88% { transform: rotate(-10deg); } 90% { transform: rotate(6deg); } 92% { transform: rotate(0deg); } }
+    @keyframes hotspotPulse { 0% { box-shadow: 0 0 0 0 rgba(194, 155, 56, 0.6); } 70% { box-shadow: 0 0 0 12px rgba(194, 155, 56, 0); } 100% { box-shadow: 0 0 0 0 rgba(194, 155, 56, 0); } }
+    .hotspot-ring { animation: hotspotPulse 2.5s infinite; }
+    .animate-float-wa { animation: gentleFloat 3.8s ease-in-out infinite alternate; }
+    .animate-float-ph { animation: gentleFloat 4.2s ease-in-out 0.4s infinite alternate; }
+    .pulse-wa { animation: radarPulse 2.8s cubic-bezier(0.24, 0, 0.38, 1) infinite; }
+    .pulse-ph { animation: radarPulse 2.8s cubic-bezier(0.24, 0, 0.38, 1) 1.2s infinite; }
+    .phone-ring { animation: phoneRinging 4.5s ease-in-out infinite; transform-origin: center; }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+
+  <!-- ==================== 1. TOP UTILITY ANNOUNCEMENT BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brand-border transition-all">
+    <div class="bg-brand-dark text-[#D5CEC6] text-[11px] py-1 px-4 tracking-wider uppercase flex justify-between items-center">
+      <div class="container mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <span class="text-brand-gold font-bold">Complimentary White-Glove Installation</span>
+          <span class="hidden md:inline text-[#555]">•</span>
+          <span class="hidden md:inline">Architectural 3D Visualizer Included</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="tel:+912284923000" class="hover:text-brand-gold transition-colors flex items-center gap-1">
+            <i data-lucide="phone" class="w-3 h-3 text-brand-gold"></i> +91 22 8492-3000
+          </a>
+          <span class="text-[#555]">|</span>
+          <a href="interiors.html" class="text-brand-gold hover:underline font-semibold">
+            Book 3D Design Session
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN NAVBAR (3-COLUMN BALANCED) -->
+    <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+      
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="flex flex-col group">
+          <span class="font-serif text-2xl lg:text-3xl font-semibold tracking-[0.18em] text-brand-dark group-hover:text-brand-gold transition-colors">EMBROSHYAL</span>
+          <span class="text-[9px] tracking-[0.35em] text-neutral-500 font-medium -mt-1 uppercase">Atelier & Living</span>
+        </a>
+      </div>
+
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.12em] text-brand-dark">
+        <a href="furniture.html" class="hover:text-brand-gold transition-colors py-2">Furniture</a>
+        <a href="rooms.html" class="text-brand-gold border-b-2 border-brand-gold py-2">Shop by Room</a>
+        <a href="interiors.html" class="hover:text-brand-gold transition-colors py-2">Home Interiors</a>
+        <a href="collections.html" class="hover:text-brand-gold transition-colors py-2">Collections</a>
+        <a href="new-arrivals.html" class="hover:text-brand-gold transition-colors py-2">New Arrivals</a>
+        <a href="inspiration.html" class="hover:text-brand-gold transition-colors py-2">Inspiration</a>
+        <a href="offers.html" class="hover:text-brand-gold transition-colors py-2 text-brand-terracotta">Offers</a>
+      </nav>
+
+      <div class="flex items-center gap-2 lg:gap-3">
+        <a href="furniture.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="search" class="w-5 h-5"></i></a>
+        <a href="index.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="heart" class="w-5 h-5"></i></a>
+        <a href="index.html" class="p-2 text-brand-dark hover:text-brand-gold rounded-full"><i data-lucide="shopping-bag" class="w-5 h-5"></i></a>
+        <a href="interiors.html" class="hidden sm:inline-flex items-center justify-center h-10 px-5 bg-[#C29B38] hover:bg-[#D4AB47] text-[#161412] font-bold text-xs uppercase tracking-widest rounded transition-all shadow-md ml-2">
+          Book Consultation
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <div class="bg-brand-dark text-white py-16 px-4" style="background: linear-gradient(to right, rgba(22,20,18,0.95), rgba(22,20,18,0.7)), url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=80') center/cover;">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="text-xs text-neutral-400 mb-2 flex gap-2">
+        <a href="index.html" class="hover:text-brand-gold">Home</a> / <span class="text-brand-gold">Shop by Room</span>
+      </div>
+      <span class="text-brand-gold text-xs font-bold tracking-widest uppercase block mb-1">Spatial Harmony</span>
+      <h1 class="font-serif text-4xl lg:text-5xl font-light mb-3">Architectural Room Ateliers</h1>
+      <p class="text-neutral-300 text-sm max-w-2xl font-light">Explore cohesive furniture curations and interactive spatial layouts across all 8 zones in your home.</p>
+    </div>
+  </div>
+
+  <!-- 8 ROOMS SECTION -->
+  <main class="container mx-auto px-4 lg:px-8 py-16">
+    
+    <!-- Room Selector Tabs -->
+    <div class="flex gap-2 overflow-x-auto pb-4 mb-8" id="roomTabs"></div>
+
+    <!-- Interactive Room Card -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-brand-sand/50 p-6 lg:p-8 rounded-lg border border-brand-border mb-16">
+      <div class="lg:col-span-8 relative rounded-md overflow-hidden min-h-[380px] lg:min-h-[480px]">
+        <img id="roomImg" src="" alt="Room" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/25"></div>
+        <div id="hotspots"></div>
+        <div class="absolute bottom-4 left-4 bg-brand-dark/90 text-white text-xs px-3 py-1.5 rounded-full backdrop-blur-md flex items-center gap-2">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+          <span>Hover pins to inspect handcrafted furniture pieces</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 flex flex-col justify-between">
+        <div>
+          <span id="roomTag" class="text-brand-gold text-xs uppercase tracking-widest font-semibold block mb-1"></span>
+          <h2 id="roomName" class="font-serif text-3xl text-brand-dark font-medium mb-3"></h2>
+          <p id="roomDesc" class="text-neutral-600 text-sm leading-relaxed mb-6"></p>
+          <div class="space-y-3 py-4 border-y border-brand-border text-xs">
+            <div class="flex justify-between">
+              <span class="text-neutral-400 font-medium">Layout Scope:</span>
+              <span id="roomScope" class="text-brand-dark font-semibold"></span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-neutral-400 font-medium">Palette:</span>
+              <span id="roomPalette" class="text-brand-dark font-semibold"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-brand-dark text-white p-5 rounded-md mt-6">
+          <h4 class="font-serif text-lg font-normal mb-1">Need a bespoke 3D layout plan?</h4>
+          <p class="text-neutral-400 text-xs mb-4">Our interior architects provide free spatial 3D renders tailored to your exact floor plan.</p>
+          <a href="interiors.html" class="w-full h-10 bg-[#C29B38] hover:bg-[#D4AB47] text-brand-dark font-bold text-xs uppercase tracking-widest rounded flex items-center justify-center">
+            Book Free Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ==================== LUXURY 4-COLUMN FOOTER ==================== -->
+  <footer class="bg-brand-dark text-white pt-16 pb-28 md:pb-16 border-t border-white/10">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-1">
+          <a href="index.html" class="inline-block mb-1">
+            <span class="font-serif text-2xl font-semibold tracking-widest text-white block">EMBROSHYAL</span>
+            <span class="text-[10px] tracking-[0.3em] text-brand-gold uppercase block">Atelier & Living</span>
+          </a>
+          <p class="text-neutral-400 text-xs leading-relaxed mt-3">“Beautifully designed products for beautifully lived spaces.”</p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Spatial Ateliers</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="rooms.html" class="hover:text-brand-gold">Living Room</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Bedroom</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Dining Room</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Home Office</a></li>
+            <li><a href="rooms.html" class="hover:text-brand-gold">Modular Kitchen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Collections</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="furniture.html" class="hover:text-brand-gold">Curved Bouclés</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Fluted Marbles</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Artisan Cane & Teak</a></li>
+            <li><a href="furniture.html" class="hover:text-brand-gold">Monolithic Travertine</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Experience Centres</h4>
+          <p class="text-xs text-neutral-400 mb-2">Flagship Showrooms in Mumbai, South Delhi, Bengaluru & Hyderabad.</p>
+          <a href="stores.html" class="inline-flex items-center h-9 px-4 bg-[#C29B38] text-brand-dark font-bold text-xs uppercase tracking-wider rounded mt-2">
+            Book Private Tour
+          </a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-neutral-500 gap-4">
+        <span>© 2026 Embroshyal Living Private Limited. All rights reserved.</span>
+        <span>Crafted with Sustainable FSC Certified Timbers & Artisanal Joinery.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FIXED FLOATING WHATSAPP & PHONE CONCIERGE ==================== -->
+  <aside aria-label="Quick Concierge Support" class="fixed bottom-[74px] md:bottom-8 right-4 md:right-7 flex flex-row md:flex-col gap-3 z-50">
+    <div class="relative flex items-center justify-center animate-float-wa group">
+      <span class="absolute w-11 h-11 md:w-13 md:h-13 rounded-full bg-emerald-500/40 pointer-events-none pulse-wa"></span>
+      <a 
+        href="https://wa.me/918003923000?text=Hello%20Embroshyal%20Atelier%2C%20I%20would%20like%20to%20inquire%20about%20your%20luxury%20furniture%20collection." 
+        target="_blank" 
+        class="relative w-11 h-11 md:w-13 md:h-13 bg-gradient-to-tr from-[#25D366] to-[#1EBE5D] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform cursor-pointer border border-white/30"
+        title="Chat on WhatsApp"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+      </a>
+      <span class="hidden md:group-hover:inline-block absolute right-16 top-1/2 -translate-y-1/2 bg-brand-dark/95 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap border border-brand-gold/30 shadow-lg pointer-events-none">
+        WhatsApp Concierge
+      </span>
+    </div>
+
+    <div class="relative flex items-center justify-center animate-float-ph group">
+      <span class="absolute w-11 h-11 md:w-13 md:h-13 rounded-full bg-brand-gold/40 pointer-events-none pulse-ph"></span>
+      <a 
+        href="tel:+912284923000" 
+        class="relative w-11 h-11 md:w-13 md:h-13 bg-brand-dark text-brand-gold hover:bg-brand-gold hover:text-brand-dark rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-all cursor-pointer border border-brand-gold/40"
+        title="Call +91 22 8492-3000"
+      >
+        <i data-lucide="phone" class="w-5 h-5 phone-ring"></i>
+      </a>
+      <span class="hidden md:group-hover:inline-block absolute right-16 top-1/2 -translate-y-1/2 bg-brand-dark/95 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap border border-brand-gold/30 shadow-lg pointer-events-none">
+        Call +91 22 8492-3000
+      </span>
+    </div>
+  </aside>
+
+  <!-- ==================== STICKY MOBILE BOTTOM NAVIGATION BAR ==================== -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 h-15 bg-white/95 backdrop-blur-md border-t border-brand-border grid grid-cols-5 items-center z-40 shadow-lg py-1.5">
+    <a href="index.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="home" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Home</span>
+    </a>
+    <a href="furniture.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="grid" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Catalog</span>
+    </a>
+    <a href="furniture.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold">
+      <i data-lucide="search" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Search</span>
+    </a>
+    <a href="index.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold relative">
+      <i data-lucide="heart" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Wishlist</span>
+    </a>
+    <a href="index.html" class="flex flex-col items-center justify-center text-neutral-500 hover:text-brand-gold relative">
+      <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+      <span class="text-[10px] mt-0.5 font-medium">Cart</span>
+    </a>
+  </nav>
+
+  <script>
+    const ROOMS = [
+      {
+        id: 'living',
+        name: 'Living Room',
+        tag: 'The Grand Salon & Lounge',
+        scope: '180 to 450 sq.ft Spaces',
+        palette: 'Oatmeal Bouclé • Honed Travertine',
+        desc: 'Deep conversational seating, sculptural centerpieces, and organic silhouettes crafted for relaxed gatherings.',
+        img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80',
+        spots: [
+          { top: '65%', left: '38%', title: 'Solis Curved Bouclé Sofa', price: '₹1,48,000' },
+          { top: '76%', left: '68%', title: 'Atlas Monolithic Travertine Table', price: '₹68,000' }
+        ]
+      },
+      {
+        id: 'bedroom',
+        name: 'Bedroom',
+        tag: 'The Restorative Sanctuary',
+        scope: '160 to 380 sq.ft Suites',
+        palette: 'Artisan Cane • Tobacco Walnut',
+        desc: 'Calming textural palettes, breathable rattan headboards, and tailored nightstands designed for restorative rest.',
+        img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1600&q=80',
+        spots: [
+          { top: '58%', left: '46%', title: 'Aurelia Cane King Bed', price: '₹1,65,000' }
+        ]
+      },
+      {
+        id: 'dining',
+        name: 'Dining Room',
+        tag: 'The Convivial Banquet',
+        scope: '6 to 10-Seater Suites',
+        palette: 'Calacatta Viola • Burmese Teak',
+        desc: 'Honed natural marble slabs, solid oak joinery, and comfortable padded dining chairs made for long evenings.',
+        img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1600&q=80',
+        spots: [
+          { top: '66%', left: '50%', title: 'Verona Fluted Marble Dining Table', price: '₹2,10,000' }
+        ]
+      },
+      {
+        id: 'office',
+        name: 'Home Office',
+        tag: 'The Executive Studio',
+        scope: '120 to 260 sq.ft Studios',
+        palette: 'Solid Teak • Full-Grain Leather',
+        desc: 'Architectural teak desks with integrated wire containment, ergonomic lounge seats, and minimalist storage.',
+        img: 'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=1600&q=80',
+        spots: [
+          { top: '60%', left: '48%', title: 'Kyoto Minimalist Teak Study Desk', price: '₹88,000' }
+        ]
+      },
+      {
+        id: 'kitchen',
+        name: 'Modular Kitchen',
+        tag: 'The Culinary Atelier',
+        scope: 'Island & L-Shaped Suites',
+        palette: 'Quartz Waterfall • Blum Hardware',
+        desc: 'Seamless German soft-close drawers, quartz countertops, concealed pantries, and ambient LED profile joinery.',
+        img: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1600&q=80',
+        spots: []
+      },
+      {
+        id: 'kids',
+        name: 'Kids Room',
+        tag: 'The Imagination Suite',
+        scope: '140 to 280 sq.ft Suites',
+        palette: 'Bleached Birch • Non-Toxic Seal',
+        desc: 'Rounded non-toxic hardwood beds, modular study zones, and cheerful organizing towers built to grow with them.',
+        img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80',
+        spots: []
+      },
+      {
+        id: 'entryway',
+        name: 'Entryway',
+        tag: 'The Formal Foyer',
+        scope: '60 to 180 sq.ft Foyers',
+        palette: 'Roman Travertine • Brass Inlays',
+        desc: 'Sculptural console tables, statement mirrors, catch-all catchments, and concealed shoe cabinets.',
+        img: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1600&q=80',
+        spots: []
+      },
+      {
+        id: 'outdoor',
+        name: 'Outdoor & Balcony',
+        tag: 'The Open-Air Verandah',
+        scope: 'Patios, Balconies & Terraces',
+        palette: 'Grade-A Teak • Olefin Textiles',
+        desc: 'Weather-resistant teak loungers, quick-dry olefin fabrics, and sculptural powder-coated aluminum tables.',
+        img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=80',
+        spots: []
+      }
+    ];
+
+    let current = ROOMS[0];
+
+    window.onload = () => {
+      lucide.createIcons();
+      renderTabs();
+      showRoom(current);
+    };
+
+    function renderTabs() {
+      document.getElementById('roomTabs').innerHTML = ROOMS.map(r => `
+        <button onclick="setRoom('${r.id}')" class="px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${r.id === current.id ? 'bg-brand-dark text-white shadow-md' : 'bg-white text-neutral-600 border border-brand-border hover:border-brand-gold'}">
+          ${r.name}
+        </button>
+      `).join('');
+    }
+
+    function setRoom(id) {
+      current = ROOMS.find(x => x.id === id) || ROOMS[0];
+      renderTabs();
+      showRoom(current);
+    }
+
+    function showRoom(r) {
+      document.getElementById('roomImg').src = r.img;
+      document.getElementById('roomTag').textContent = r.tag;
+      document.getElementById('roomName').textContent = r.name;
+      document.getElementById('roomDesc').textContent = r.desc;
+      document.getElementById('roomScope').textContent = r.scope;
+      document.getElementById('roomPalette').textContent = r.palette;
+
+      document.getElementById('hotspots').innerHTML = r.spots.map(h => `
+        <div class="absolute -translate-x-1/2 -translate-y-1/2 group/pin z-20 cursor-pointer" style="top: ${h.top}; left: ${h.left};">
+          <div class="w-8 h-8 rounded-full bg-brand-dark/85 border-2 border-brand-gold text-brand-gold flex items-center justify-center font-bold text-xs hotspot-ring">
+            +
+          </div>
+          <div class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-brand-dark/95 text-white p-3 rounded shadow-2xl border border-brand-gold/40 w-48 opacity-0 pointer-events-none group-hover/pin:opacity-100 transition-opacity">
+            <h5 class="font-serif text-sm font-medium mb-1">${h.title}</h5>
+            <span class="text-xs font-bold text-brand-gold">${h.price}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+  </script>
+</body>
+</html>
